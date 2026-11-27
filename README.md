@@ -39,6 +39,13 @@ OtoKeyboard checks for updates automatically when it starts.
 OtoKeyboard only sends an anonymous signal to count active users. Your name, e-mail address and anything you type are never collected or sent.
 Terms of Use and Privacy Policy: https://otokeyboard.karexi.com.tr/terms-of-use-and-privacy-policy/
 
+⚠️ Important
+
+- OtoKeyboard is provided "as is" and you use it entirely at your own risk. You are responsible for how you use it and for following the rules of any program, game or website you use it with.
+- Do not store passwords, bank details or other sensitive information in your shortcuts. They are saved on your computer as plain text.
+- Only download OtoKeyboard from our official sources: https://otokeyboard.karexi.com.tr/ and https://github.com/KarexiDEV/OtoKeyboard . We are not responsible for copies downloaded from anywhere else.
+- By using OtoKeyboard, you agree to our Terms of Use and Privacy Policy: https://otokeyboard.karexi.com.tr/terms-of-use-and-privacy-policy/
+
 🖥️ System Requirements
 
 - Windows 10 or newer (64-bit)
