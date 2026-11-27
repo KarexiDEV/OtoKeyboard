@@ -1,6 +1,30 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## [v1.2.5]
+### Notes
+- Removed all remaining license code. Every feature is now available to everyone, free of charge.
+- Shortcuts are now more flexible: any key combination (e.g. R+T) and up to 3 keys are supported.
+- Image recognition has been greatly improved. It is now more accurate and works across multiple monitors and different screen scales.
+- A refreshed, modern interface: dark title bars, redesigned menus and a cleaner shortcut table.
+- The text editor now has quick buttons for frequently used commands like Enter, Tab, Wait, Clipboard and Date.
+- Settings are now saved automatically.
+- System actions like shutdown and sleep now start with a 10-second countdown that you can cancel.
+- The program starts faster.
+- "Start with Windows" and sleep mode have been fixed.
+- Fixes for the macro recorder, text expansion and settings import/export.
+- Translations have been completed for all languages.
+- Updates are now more secure.
+- If you encounter any issues after the update, please report it via https://api.karexi.com.tr/feed-back/ or contact us at contact@karexi.com.tr
+
+## [v1.2.4]
+### Notes
+- User feedback system has been added.
+- Backend API servers have been completely migrated to a faster infrastructure.
+- Real-time active version tracking system has been integrated.
+- An issue in the Image Action module has been fixed.
+- Core code optimization and security improvements have been applied.
+
 ## [v1.2.3]
 ### Notes
 - Identified issues have been fixed.
@@ -40,11 +64,10 @@ All notable changes to this project will be documented in this file.
 
 ## [v1.1.8]
 ### Notes
-- 
+- Minor improvements and bug fixes.
 
 ## [v1.1.7]
 ### Notes
 - The app is still under active development. Frequent updates are inevitable — thank you for your patience and support!
 - Each update is another brick laid for a stronger foundation. 🏗️
 - Stay tuned, the upcoming features might surprise you!
-
