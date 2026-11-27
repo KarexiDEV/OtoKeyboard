@@ -1,29 +1,37 @@
-End-User License Agreement (EULA) for OtoKeyboard
+OtoKeyboard Terms of Use and Privacy Policy (End-User License Agreement)
 
-This End-User License Agreement ("Agreement") is a legal agreement between you ("Licensee" or "You") and KarexiDev ("Licensor") for the OtoKeyboard software ("Software").
+Last Updated: November 27, 2026
 
-By installing, copying, or otherwise using the Software, you agree to be bound by the terms of this Agreement. If you do not agree to the terms of this Agreement, do not install or use the Software.
+Please read this document carefully before using the OtoKeyboard software ("Software"). The Software is provided by KarexiDEV ("Developer") completely free of charge. By installing, copying or otherwise using the Software, you agree to the terms in this agreement. If you do not agree, do not install or use the Software.
 
-1. GRANT OF LICENSE
-The Licensor grants you a revocable, personal, non-exclusive, non-transferable, limited license to download, install, and use the Software on a single device owned and controlled by you, strictly in accordance with the terms of this Agreement.
+Section 1: Terms of Use
 
-2. RESTRICTIONS
-You agree not to, and you will not permit others to:
-a) Copy, modify, or create derivative works of the Software or any part thereof.
-b) Reverse engineer, decompile, or disassemble the Software.
-c) Rent, lease, lend, sell, sublicense, or otherwise commercially exploit the Software.
-d) Remove any copyright or other proprietary notices from the Software.
+- 1.1. License: OtoKeyboard is a free desktop application designed to automate repetitive typing tasks. The Developer grants you a personal, non-exclusive, non-transferable and completely free license to install and use the Software on any device you own or control. You may share the original, unmodified installer with others free of charge.
+- 1.2. Prohibited Uses: You may not modify the Software or create derivative works from it; reverse engineer, decompile or disassemble it; sell, rent, sublicense or otherwise commercially exploit it; remove any copyright or other proprietary notices from it; or use it for illegal or malicious activities.
+- 1.3. Use at Your Own Risk: You use the Software entirely at your own risk and responsibility. You alone decide what the Software does on your computer, including which keys it presses, what text it types, which programs, commands, files or URLs it runs and which system actions (e.g., Shut Down Computer) it performs. You are solely responsible for all results of your shortcuts, macros and settings, and for following the rules and terms of any other programs, games or websites you use the Software with.
+- 1.4. Sensitive Information: Do not store passwords, bank or card details, or any other sensitive information in the Software. Shortcuts, text expansions, clipboard history and exported settings files are stored on your device as plain text. You are solely responsible for any information you choose to store, type or copy using the Software, and for keeping your device and your exported files secure.
+- 1.5. Official Sources: The Software is officially distributed only through https://otokeyboard.karexi.com.tr/ and https://github.com/KarexiDEV/OtoKeyboard. The Developer is not responsible for copies obtained from any other source, or for copies that have been modified by anyone else.
+- 1.6. Third Parties: The Developer is not responsible for damages caused by third parties, including unauthorized access to your device, accounts or files, malware on your device, or the failure of your internet connection or of third-party services.
+- 1.7. Disclaimer of Warranty: The Software is provided "as is" and "as available", without warranty of any kind, express or implied. The Developer does not guarantee that the Software will be error-free or uninterrupted, or that it will work with every program, game or system.
+- 1.8. Limitation of Liability: To the maximum extent permitted by law, the Developer cannot be held responsible for any direct or indirect damages, including game/platform bans, account suspensions, data loss, financial loss, leaked information or system crashes resulting from the use of or inability to use the Software. All risks are borne by the user.
+- 1.9. Your Responsibility to the Developer: If any claim is made against the Developer because of the way you used the Software or because you broke this agreement, you agree to take responsibility for that claim and its costs.
+- 1.10. Termination: Your license ends automatically if you break any of these terms. In that case, you must stop using and delete the Software.
+- 1.11. Copyright: The Software is protected by copyright laws. The Software is licensed, not sold. All rights to the Software remain the property of the Developer.
 
-3. COPYRIGHT
-The Software is protected by copyright laws and international copyright treaties, as well as other intellectual property laws and treaties. The Software is licensed, not sold. Ownership of the Software and all copyright, trade secrets, and other intellectual property rights therein shall remain at all times the property of the Licensor.
+Section 2: Privacy Policy
 
-4. DISCLAIMER OF WARRANTY
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE LICENSOR DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+The Software does not require an account and does not collect data that personally identifies you, such as your name or e-mail address.
 
-5. LIMITATION OF LIABILITY
-IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY SPECIAL, INCIDENTAL, INDIRECT, OR CONSEQUENTIAL DAMAGES WHATSOEVER (INCLUDING, BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, BUSINESS INTERRUPTION, OR LOSS OF DATA) ARISING OUT OF THE USE OF OR INABILITY TO USE THE SOFTWARE.
+- Local Storage: All your shortcuts, settings, images and clipboard history are stored solely on your own computer. This data and anything you type are never sent to our servers.
+- Anonymous Usage Count: To count active users, the Software creates a random installation ID when it is first started and stores it on your computer. While the Software is running, it periodically sends this random ID, a random session ID and the version number of the Software to our servers. These IDs contain no personal or hardware information. To prevent abuse, our server stores your IP address only in a one-way encrypted (hashed) form, never as the IP address itself.
+- Updates: The Software checks for new versions and downloads updates from GitHub. These requests are handled by GitHub and are subject to GitHub's privacy statement (https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). The Software also asks our server for the latest version of this agreement; no personal data is sent with this request.
+- Feedback Form: If you use our feedback form (https://api.karexi.com.tr/feed-back/), we store only the information you enter (feedback type, message, rating and, if you choose to provide them, program language and operating system). The form does not ask for your e-mail address or name.
+- No Sale or Advertising: We do not sell your data, show advertisements or use third-party tracking in the Software.
 
-By accepting this agreement, you may proceed to use the Software.
+Section 3: General Provisions
 
-Date: October 4, 2025
-Licensor: KarexiDev
+This agreement may be updated by the Developer at any time. When it changes, the Software will ask you to accept the new version before you continue using it. If you have any questions, please contact us through our feedback page (https://api.karexi.com.tr/feed-back/) or at contact@karexi.com.tr.
+
+Online version: https://otokeyboard.karexi.com.tr/terms-of-use-and-privacy-policy/
+
+Licensor: KarexiDEV
