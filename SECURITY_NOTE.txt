@@ -8,11 +8,9 @@ When you try to run the program (.exe file), Windows may show you a security war
 
 THIS IS NOT AN ERROR.
 
-This warning appears because the program is made by an independent developer and does not yet have a digital code signing certificate.
+This warning appears because OtoKeyboard is made by an independent developer and is distributed without a paid code signing certificate. Windows shows the same warning for many free programs from small developers.
 
-Our program will be signed soon, and this warning will be removed in future versions.
-
-The current version of the program is safe and does not contain any malware.
+OtoKeyboard is safe and does not contain any malware.
 
 To bypass the warning and launch the program:
 1. On the blue warning screen, click on "More info".
@@ -20,8 +18,11 @@ To bypass the warning and launch the program:
 
 The program will then start safely.
 
-If you have any questions or issues, you can contact our support team:
-support@otokeyboard.com
- 
+If you have any questions or issues, please send them through our feedback page (recommended):
+https://api.karexi.com.tr/feed-back/
+
+You can also contact our support team by e-mail:
+contact@karexi.com.tr
+
 Thank you for your understanding and support,
 KarexiDEV
