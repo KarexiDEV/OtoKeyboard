@@ -10,7 +10,10 @@ THIS IS NOT AN ERROR.
 
 This warning appears because OtoKeyboard is made by an independent developer and is distributed without a paid code signing certificate. Windows shows the same warning for many free programs from small developers.
 
-OtoKeyboard is safe and does not contain any malware.
+OtoKeyboard is safe and does not contain any malware. This applies only to copies downloaded from our official sources:
+https://otokeyboard.karexi.com.tr/
+https://github.com/KarexiDEV/OtoKeyboard
+If you downloaded OtoKeyboard from anywhere else, please delete it and download it again from one of these sources.
 
 To bypass the warning and launch the program:
 1. On the blue warning screen, click on "More info".
